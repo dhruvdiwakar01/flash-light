@@ -1,0 +1,108 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Impostograph';
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+:root{
+    --x: 400px;
+    --y: 400px;
+}
+
+.box{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    z-index: 9;
+    background: radial-gradient(90px at var(--x) var(--y), rgba(255, 255, 255, 0.407) , rgba(0, 0, 0, 0.864));
+
+}
+main {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+
+}
+main h1{
+    color: white;
+    font-size: 3rem;
+    letter-spacing: 3px;
+    padding: 1rem;
+}
+
+
+main h1 span{
+    color: red;
+}
+main #lobby{
+    background-image: url(https://cdn.shopify.com/s/files/1/0249/6390/7665/files/Among-Us-Map-Retusche-Full-Small.jpg?v=1606495416);
+    height: 80%;
+    width: 80%;
+    background-position: center;
+    background-size: cover;
+    background-color: black;
+
+}
+main #lobby .players{
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+main #lobby .players img{
+    height: 50px;
+
+}
+main #lobby .players h5{
+    font-size: 15px;
+
+}
+
+main #lobby #player1{
+    position: absolute;
+    top: 29%;
+    left: 23%;
+}
+main #lobby #player2{
+    position: absolute;
+    top: 47%;
+    left: 30.5%;
+}
+main #lobby #player3{
+    position: absolute;
+    top: 70%;
+    left: 49%;
+}
+main #lobby #player4{
+    
+    position: absolute;
+    top: 76%;
+    left: 69%;
+}
+main #lobby #player2 h5{
+    color: red;
+}
+main #lobby #player5{
+    position: absolute;
+    top: 46%;
+    left: 80.5%;
+}
+main #lobby #player6{
+    position: absolute;
+    top: 25%;
+    left: 68%;
+}
+
+
